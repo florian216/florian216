@@ -1,9 +1,5 @@
 ## Hi, I'm Florian :-)
 
-> [!NOTE]
-> **Looking for an internship** — I'm currently seeking a 6-month end-of-studies internship in quantum computing, starting February 2027. If you have an opportunity that might be a fit, feel free to reach out at [contact@florianf.me](mailto:contact@florianf.me).
-
-
 ⚛️ **Quantum Computing Student at EPITA** | 🌐︎ **Based in Paris, open to relocation ✈️**
 
 Fascinated by quantum computing and its applications. I'm currently working on quantum virtual machines and multi-tenancy with [Scaleway](https://github.com/vmscw/pfee-epita-qvm).
